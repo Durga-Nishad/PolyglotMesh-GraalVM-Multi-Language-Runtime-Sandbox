@@ -1,0 +1,13 @@
+.code-editor {
+  width: 100%;
+  min-height: 0;
+  background: rgba(253, 252, 255, 0.9);
+}
+
+.code-editor__loading {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}

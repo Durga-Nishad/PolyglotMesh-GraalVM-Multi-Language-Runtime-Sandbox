@@ -1,0 +1,144 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-7);
+}
+
+.about__block {
+  max-width: 880px;
+}
+
+.about__block h2 {
+  font-size: var(--fs-xl);
+  margin-bottom: var(--s-3);
+}
+
+.about__block p {
+  color: var(--text-soft);
+  max-width: 68ch;
+}
+
+.about__block p + p {
+  margin-top: var(--s-3);
+}
+
+.about__layers {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  color: var(--text-soft);
+  max-width: 70ch;
+}
+
+.about__layers li::marker {
+  color: var(--accent);
+  font-family: var(--font-mono);
+}
+
+.about__layers strong {
+  color: var(--text);
+}
+
+.about__stack {
+  margin: 0;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-md);
+  background: var(--bg-raised);
+}
+
+.about__stack > div {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: var(--s-4);
+  padding: var(--s-3) var(--s-5);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.about__stack > div:last-child {
+  border-bottom: none;
+}
+
+.about__stack dt {
+  font-weight: 600;
+}
+
+.about__stack dd {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: var(--fs-sm);
+}
+
+.about__team {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-4);
+}
+
+.member {
+  padding: var(--s-5);
+  background: var(--bg-raised);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-md);
+}
+
+.member__avatar {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--s-3);
+  border-radius: 50%;
+  background: var(--accent-wash);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.member h3 {
+  font-size: var(--fs-lg);
+}
+
+.member__role {
+  color: var(--accent);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  margin: 2px 0 var(--s-2);
+}
+
+.member p {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+.about__block--warn {
+  padding: var(--s-5);
+  border: 1px solid rgba(255, 200, 87, 0.35);
+  border-radius: var(--r-md);
+  background: rgba(255, 200, 87, 0.05);
+}
+
+.about__block--warn ul {
+  margin: 0 0 var(--s-3);
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  color: var(--text-soft);
+  font-size: var(--fs-sm);
+}
+
+@media (max-width: 720px) {
+  .about__team {
+    grid-template-columns: 1fr;
+  }
+
+  .about__stack > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
