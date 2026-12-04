@@ -1,0 +1,84 @@
+/* Design tokens: every colour, size and font used by the app lives here.
+   Look: "candy glass". A light aurora gradient page, frosted-glass panels, and glossy plastic buttons. */
+:root {
+  /* Page background: soft aurora made of four tinted glows over a lilac base */
+  --page-bg:
+    radial-gradient(900px 620px at 6% 4%, #ffd0e8 0%, transparent 62%),
+    radial-gradient(820px 620px at 96% 8%, #b6e5ff 0%, transparent 62%),
+    radial-gradient(900px 700px at 82% 96%, #d8c6ff 0%, transparent 62%),
+    radial-gradient(760px 540px at 4% 92%, #c4f4dc 0%, transparent 62%),
+    #efeaff;
+
+  /* Glass surfaces (translucent white, so the aurora shows through) */
+  --bg: rgba(255, 255, 255, 0.4);
+  --bg-raised: rgba(255, 255, 255, 0.58);
+  --surface: rgba(255, 255, 255, 0.74);
+  --surface-2: rgba(255, 255, 255, 0.92);
+  --line: rgba(105, 90, 200, 0.3);
+  --line-soft: rgba(105, 90, 200, 0.15);
+  --glass-edge: rgba(255, 255, 255, 0.9);
+
+  /* Text: deep indigo ink */
+  --text: #1d1b3f;
+  --text-soft: #46447a;
+  --muted: #6a679c;
+
+  /* Brand accent (violet) with cyan and pink as companions */
+  --accent: #6d4dff;
+  --accent-strong: #5a3be8;
+  --accent-ink: #ffffff;
+  --accent-wash: rgba(109, 77, 255, 0.12);
+  --accent-2: #19b8ff;
+  --accent-3: #ff5fa2;
+
+  /* Language colours: used ONLY to mark a language */
+  --python: #2f7bff;
+  --js: #f2a900;
+  --java: #ff6b3d;
+
+  /* Status (darker than on a dark theme so text stays readable on light glass) */
+  --ok: #0c9a58;
+  --warn: #b86e00;
+  --danger: #dc2f4c;
+  --info: #2f7bff;
+
+  /* Glossy plastic gradients and depth */
+  --plastic: linear-gradient(180deg, #9a84ff 0%, #6d4dff 52%, #5a3be8 100%);
+  --plastic-soft: linear-gradient(180deg, #ffffff 0%, #ece8ff 100%);
+  --shadow-glass: 0 14px 36px rgba(76, 60, 170, 0.16), 0 2px 6px rgba(76, 60, 170, 0.08);
+  --shadow-lift: 0 8px 18px rgba(76, 60, 170, 0.18);
+  --inset-gloss: inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 0 rgba(120, 100, 220, 0.1);
+  --blur: blur(18px) saturate(170%);
+
+  /* Type */
+  --font-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Hanken Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.15rem;
+  --fs-xl: 1.45rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: clamp(2.3rem, 1.2rem + 3.6vw, 3.7rem);
+
+  /* Spacing (4px grid) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 72px;
+
+  /* Rounder than before: glass and plastic both look better with generous corners */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+
+  --nav-height: 64px;
+  --page-width: 1180px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
